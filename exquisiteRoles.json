@@ -1,0 +1,56 @@
+{
+  "server": "EXQUISITE",
+  "inviteUrl": "https://discord.gg/harto-1052988856737210478",
+  "roles": [
+    {
+      "id": "preset-nouvelle-vague",
+      "name": "✦ Nouvelle Vague",
+      "bonus": 0
+    },
+    {
+      "id": "preset-exe-coded",
+      "name": "EXE Coded",
+      "bonus": 3
+    },
+    {
+      "id": "preset-exe-booster",
+      "name": "EXE Booster",
+      "bonus": 2
+    },
+    {
+      "id": "preset-exe-legend",
+      "name": "EXE LEGEND",
+      "bonus": 5
+    },
+    {
+      "id": "preset-avant-garde",
+      "name": "✦ Avant-garde",
+      "bonus": 10
+    },
+    {
+      "id": "preset-fondation",
+      "name": "✦ Fondation",
+      "bonus": 2
+    },
+    {
+      "id": "preset-heritage",
+      "name": "✦ Héritage",
+      "bonus": 3
+    },
+    {
+      "id": "preset-praedium",
+      "name": "✦ P R Æ D I U M",
+      "bonus": 5
+    },
+    {
+      "id": "preset-cc",
+      "name": "✦ CC",
+      "bonus": 4
+    },
+    {
+      "id": "preset-exe",
+      "name": "EXE",
+      "bonus": 1
+    }
+  ]
+}
